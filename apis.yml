@@ -1,0 +1,29 @@
+aid: daminion-net
+name: Daminion
+description: 'Daminion is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/daminion-net/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-12'
+modified: '2026-12-12'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://daminion.net/
+- type: Documentation
+  url: https://daminion.net/daminion-api/
+x-submission-notes: Daminion is a digital asset management (DAM) platform (on-premise, cloud and hybrid).
+  Its HTTP API uses RPC-style endpoints (POST with JSON bodies) plus content-upload endpoints, served
+  from the custo
+x-submission-probe: root 200, invented path 404, docs 200
