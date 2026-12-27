@@ -66,11 +66,15 @@
 
 Daminion is a digital asset management (DAM) platform offering on‑premise, cloud and hybrid solutions. It provides a robust HTTP API with RPC‑style JSON endpoints and content‑upload capabilities, enabling organizations to store, retrieve, organize and share media assets efficiently. The platform emphasizes user‑friendly workflows, secure asset handling, and scalable storage for teams of all sizes.
 
-**Areas:** Company · Digital-Asset-Management · Media · Storage · API
+**Areas:** Digital Asset Management · Media · Storage · On-Premise Software · Cloud DAM · Media Management · AI Tagging · Geotagging · File Server Integration
 
 ## Daminion on APIs.io
 
 Everything profiled for Daminion is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/daminion-net/](https://apis.io/providers/daminion-net/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Daminion API](https://apis.io/apis/daminion-net/daminion-api/)
 
 ### Published properties
 
@@ -88,6 +92,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://daminion.net/)
 - [Documentation](https://daminion.net/daminion-api/)
+- [Getting started](https://daminion.net/docs/artificial-intelligence/face-recognition-setup/)
 - [Pricing](https://daminion.net/pricing/)
 - [Support](https://daminion.net/support/)
 - [Changelog](https://daminion.net/whats-new/)
@@ -96,25 +101,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 15.0** — emerging · rubric 0.30.0 · scored 2026-12-12
+**Kin Score 19.1** — emerging · rubric 0.30.0 · scored 2026-12-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 53.6 |
+| Discoverability | 71.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 14.3 |
-| Developer ergonomics | 14.3 |
+| Developer ergonomics | 26.2 |
 | Access clarity | 25.5 |
 
-**Agent readiness 21.4** — agent-aware
+**Agent readiness 18.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
